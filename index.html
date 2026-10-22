@@ -14,7 +14,7 @@
 <meta property="og:description" content="RAG systems, MCP servers and agentic workflows on top of production Python backends." />
 <meta name="twitter:card" content="summary_large_image" />
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0c0e'/><text y='68' x='50' text-anchor='middle' font-size='54' font-family='Georgia,serif' fill='%23f2b544'>H</text></svg>" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23080B18'/><text y='68' x='50' text-anchor='middle' font-size='54' font-family='Georgia,serif' fill='%23246BFD'>H</text></svg>" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -83,56 +83,64 @@
       <p class="label mono"><span>01</span> Experience</p>
 
       <article class="role reveal">
-        <div class="role-meta">
-          <h3>Ambition Publishers</h3>
-          <p class="pos">Software Engineer — Generative AI &amp; Agentic Systems</p>
-          <p class="when mono">Nov 2025 — Present</p>
-        </div>
-        <div class="role-body">
-          <ul>
-            <li>Built <strong>Ditto</strong>, an AI-native content platform — a Cloudflare Workers runtime in TypeScript that turns GPT-generated quizzes, notes, simulations and interactive activities into persistent URLs, then tracks how students interact with them. No hosting or deployment work for the teacher.</li>
-            <li>Exposed the platform as an <strong>MCP server</strong>, so Claude and ChatGPT publish an activity and read the results back inside the same conversation the teacher used to describe the lesson.</li>
-            <li>Shipped a <strong>RAG chatbot for teachers</strong> grounded in our own published textbooks — answers tied to the book being taught from, not the model's general knowledge.</li>
-            <li>Backend services for the company <strong>LMS</strong>: course and content management, classroom delivery, assessments, student and teacher workflows, learning-progress tracking.</li>
-          </ul>
-          <p class="tags mono">Python · TypeScript · Cloudflare Workers · MCP · RAG · OpenAI</p>
-        </div>
+        <header class="role-head">
+          <div>
+            <h3><span class="pip blue"></span>Ambition Publishers</h3>
+            <p class="pos">Software Engineer — Generative AI &amp; Agentic Systems</p>
+            <p class="ctx">Classroom content and LMS platform</p>
+          </div>
+          <p class="when">Nov 2025 — Present</p>
+        </header>
+        <ul class="points">
+          <li>Built <strong>QuizLoop</strong>, a quiz and learning-analytics platform: teachers create assessments, share them with students, get responses graded automatically, and see which topics need more revision.</li>
+          <li>Developed a <strong>textbook-based RAG pipeline</strong> that generates quiz questions, answer keys and explanations from the relevant textbook content — assessments stay aligned with the prescribed curriculum, and teachers can check the source material.</li>
+          <li>Built an <strong>MCP server</strong> for QuizLoop that exposes curriculum search, quiz creation and assessment analytics as typed tools for Claude and ChatGPT, with backend authorization enforcing school- and class-level access.</li>
+        </ul>
+        <ul class="tags" aria-label="Tech">
+          <li>Python</li><li>RAG</li><li>MCP</li><li>LLM APIs</li>
+        </ul>
       </article>
 
       <article class="role reveal">
-        <div class="role-meta">
-          <h3>BookEve</h3>
-          <p class="pos">SDE <span class="sub">(Feb — Oct 2025)</span><br />Intern <span class="sub">(Aug 2024 — Jan 2025)</span></p>
-          <p class="when mono">Multi-tenant platform for independent beauty professionals</p>
-        </div>
-        <div class="role-body">
-          <ul>
-            <li>Owned the backend end to end — onboarding, bookings, serviceability, profiles, payments — on <strong>Django/DRF + FastAPI</strong> over PostgreSQL and Redis. Razorpay and WhatsApp Business API messaging ran on Celery workers, deliberately <em>off the request path</em>.</li>
-            <li>Chose <strong>shared-schema multi-tenancy</strong> over schema-per-tenant for a 1,000–10,000 tenant target: every artist gets an SEO-indexable subdomain storefront, all on one database.</li>
-            <li>Built the <strong>serviceability engine</strong> — real-time booking eligibility across cities, pincodes, service areas, availability windows and slot duration. Every booking on the platform passes through it.</li>
-            <li>Shipped an <strong>LLM package builder</strong> that turns artist profile, onboarding answers and on-screen selections into an editable 15+ field draft.</li>
-            <li>Cut artist onboarding from a <strong>2–4 minute form to near-instant</strong> by pre-filling profiles from Instagram's Graph API.</li>
-            <li>Set up the team's <strong>AI-assisted delivery pipeline</strong>: meeting transcripts → GitHub issues via Claude → coding agents → automated Gemini review → human merge.</li>
-            <li>Ran CI/CD and infra — GitHub Actions (PR → CI → merge → auto-deploy to EC2), EC2/S3/RDS, backups, a cross-account database migration — and shipped the <strong>Android and iOS apps</strong> through Play Console and App Store Connect.</li>
-          </ul>
-          <p class="tags mono">Django · DRF · FastAPI · PostgreSQL · Redis · Celery · AWS · Flutter</p>
-        </div>
+        <header class="role-head">
+          <div>
+            <h3><span class="pip violet"></span>BookEve</h3>
+            <p class="pos">SDE <span class="sub">(Feb — Oct 2025)</span> · Intern <span class="sub">(Aug 2024 — Jan 2025)</span></p>
+            <p class="ctx">Multi-tenant platform for independent beauty professionals</p>
+          </div>
+          <p class="when">Aug 2024 — Oct 2025</p>
+        </header>
+        <ul class="points">
+          <li>Owned the backend end to end — onboarding, bookings, serviceability, profiles, payments — on <strong>Django/DRF + FastAPI</strong> over PostgreSQL and Redis. Razorpay and WhatsApp Business API messaging ran on Celery workers, deliberately <em>off the request path</em>.</li>
+          <li>Chose <strong>shared-schema multi-tenancy</strong> over schema-per-tenant for a 1,000–10,000 tenant target: every artist gets an SEO-indexable subdomain storefront, all on one database.</li>
+          <li>Built the <strong>serviceability engine</strong> — real-time booking eligibility across cities, pincodes, service areas, availability windows and slot duration. Every booking on the platform passes through it.</li>
+          <li>Shipped an <strong>LLM package builder</strong> that turns artist profile, onboarding answers and on-screen selections into an editable 15+ field draft.</li>
+          <li>Cut artist onboarding from a <strong>2–4 minute form to near-instant</strong> by pre-filling profiles from Instagram's Graph API.</li>
+          <li>Set up the team's <strong>AI-assisted delivery pipeline</strong>: meeting transcripts → GitHub issues via Claude → coding agents → automated Gemini review → human merge.</li>
+          <li>Ran CI/CD and infra — GitHub Actions (PR → CI → merge → auto-deploy to EC2), EC2/S3/RDS, backups, a cross-account database migration — and shipped the <strong>Android and iOS apps</strong> through Play Console and App Store Connect.</li>
+        </ul>
+        <ul class="tags" aria-label="Tech">
+          <li>Django</li><li>DRF</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>AWS</li><li>Flutter</li>
+        </ul>
       </article>
 
       <article class="role reveal">
-        <div class="role-meta">
-          <h3>Qmansys Infosolutions</h3>
-          <p class="pos">Software Engineering Intern</p>
-          <p class="when mono">Jul — Oct 2024<br />NASSCOM Centre of Excellence — IoT &amp; AI</p>
-        </div>
-        <div class="role-body">
-          <ul>
-            <li>Three-month internship under the <strong>NASSCOM CoE (IoT &amp; AI)</strong> programme, on the <strong>EV Battery Health Monitoring System</strong>.</li>
-            <li>Designed and built the <strong>FastAPI backend</strong> — APIs and data models ingesting real-time battery telemetry: voltage, current and temperature.</li>
-            <li>Implemented the <strong>battery-health computation</strong> and wired it to a Flutter client for live monitoring and insights.</li>
-          </ul>
-          <p class="tags mono">Python · FastAPI · PostgreSQL · Firebase · Flutter</p>
-        </div>
+        <header class="role-head">
+          <div>
+            <h3><span class="pip cyan"></span>Qmansys Infosolutions</h3>
+            <p class="pos">Software Engineering Intern</p>
+            <p class="ctx">NASSCOM Centre of Excellence — IoT &amp; AI</p>
+          </div>
+          <p class="when">Jul — Oct 2024</p>
+        </header>
+        <ul class="points">
+          <li>Three-month internship under the <strong>NASSCOM CoE (IoT &amp; AI)</strong> programme, on the <strong>EV Battery Health Monitoring System</strong>.</li>
+          <li>Designed and built the <strong>FastAPI backend</strong> — APIs and data models ingesting real-time battery telemetry: voltage, current and temperature.</li>
+          <li>Implemented the <strong>battery-health computation</strong> and wired it to a Flutter client for live monitoring and insights.</li>
+        </ul>
+        <ul class="tags" aria-label="Tech">
+          <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Firebase</li><li>Flutter</li>
+        </ul>
       </article>
     </div>
   </section>
@@ -141,48 +149,60 @@
   <section id="projects" class="section alt">
     <div class="wrap">
       <p class="label mono"><span>02</span> Selected builds</p>
-      <div class="cards">
 
-        <a class="card reveal" href="https://github.com/himanshuxcode/youtube-search-agent" target="_blank" rel="noopener">
-          <p class="card-kind mono">Open source</p>
-          <h3>YouTube Search Agent <span class="arrow" aria-hidden="true">↗</span></h3>
-          <p>An agent that finds videos YouTube's algorithm would never surface. It decomposes a goal into 5+ sub-queries, fans them out in parallel, scores every candidate on a 5-axis rubric and switches strategy between iterations. One run searched <strong>239 candidates across 4 iterations</strong> and returned five videos with under 515 views each.</p>
-          <p class="tags mono">Python · LangGraph · LangSmith · GPT-4o · Pydantic · YouTube Data API</p>
+      <div class="bento">
+
+        <a class="tile blue wide reveal" href="https://github.com/himanshuxcode/youtube-search-agent" target="_blank" rel="noopener">
+          <p class="kind">Open source</p>
+          <h3>YouTube Search Agent</h3>
+          <p class="desc">An agent that finds videos YouTube's algorithm would never surface. It decomposes a goal into 5+ sub-queries, fans them out in parallel, scores every candidate on a 5-axis rubric and switches strategy between iterations. One run searched <strong>239 candidates across 4 iterations</strong> and returned five videos with under 515 views each.</p>
+          <ul class="tags"><li>Python</li><li>LangGraph</li><li>LangSmith</li><li>GPT-4o</li><li>Pydantic</li><li>YouTube Data API</li></ul>
+          <span class="go">GitHub <span aria-hidden="true">↗</span></span>
         </a>
 
-        <div class="card reveal">
-          <p class="card-kind mono">At Ambition Publishers</p>
-          <h3>Ditto</h3>
-          <p>An AI-native content runtime on <strong>Cloudflare Workers</strong>. Generated classroom material becomes a persistent, shareable URL with interaction and result tracking — and the whole platform is reachable as an MCP server, so an assistant can publish a lesson and read back how the class did.</p>
-          <p class="tags mono">TypeScript · Cloudflare Workers · MCP · OpenAI</p>
-        </div>
-
-        <a class="card reveal" href="https://huggingface.co/himanshutitoria/quick-commerce-perishability-model" target="_blank" rel="noopener">
-          <p class="card-kind mono">Hugging Face</p>
-          <h3>Quick-Commerce Perishability Tagging <span class="arrow" aria-hidden="true">↗</span></h3>
-          <p>A fine-tuned <strong>BERT classifier</strong> that tags quick-commerce catalogue products by shelf life, so perishables route differently through storage and delivery. Published as a model and a companion Space on Hugging Face.</p>
-          <p class="tags mono">BERT · Transformers · Safetensors · Gradio Space · MIT</p>
-        </a>
-
-        <div class="card reveal">
-          <p class="card-kind mono">At Ambition Publishers</p>
+        <div class="tile reveal">
+          <p class="kind">At Ambition Publishers</p>
           <h3>Textbook RAG for teachers</h3>
-          <p>Retrieval grounded in the publisher's own textbooks, so answers come from the book the class is actually teaching from rather than the model's general knowledge.</p>
-          <p class="tags mono">Python · RAG · Embeddings · Evals</p>
+          <p class="desc">Retrieval grounded in the publisher's own textbooks, so answers come from the book the class is actually teaching from rather than the model's general knowledge.</p>
+          <ul class="tags"><li>Python</li><li>RAG</li><li>Embeddings</li><li>Evals</li></ul>
         </div>
 
-        <div class="card reveal">
-          <p class="card-kind mono">NASSCOM CoE internship</p>
+        <div class="tile reveal">
+          <p class="kind">NASSCOM CoE internship</p>
           <h3>EV Battery Health Monitoring</h3>
-          <p>Real-time telemetry from EV battery packs — voltage, current, temperature — ingested by a <strong>FastAPI</strong> service that computes pack health and streams it to a Flutter app for live monitoring.</p>
-          <p class="tags mono">FastAPI · PostgreSQL · Firebase · Flutter</p>
+          <p class="desc">Real-time telemetry from EV battery packs — voltage, current, temperature — ingested by a <strong>FastAPI</strong> service that computes pack health and streams it to a Flutter app for live monitoring.</p>
+          <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Firebase</li><li>Flutter</li></ul>
         </div>
 
-        <a class="card reveal" href="https://github.com/himanshuxcode/home_automation_backend" target="_blank" rel="noopener">
-          <p class="card-kind mono">Personal build</p>
-          <h3>Home Automation <span class="arrow" aria-hidden="true">↗</span></h3>
-          <p>A two-part home-automation project: a <strong>FastAPI</strong> service handling JWT auth and user management, and a <strong>Flutter</strong> client with OTP sign-in, per-room device control and a notification feed.</p>
-          <p class="tags mono">Python · FastAPI · JWT · Flutter · go_router</p>
+        <div class="tile violet wide reveal">
+          <p class="kind">At Ambition Publishers</p>
+          <h3>QuizLoop</h3>
+          <p class="desc">A quiz and learning-analytics platform for classrooms: teachers create assessments, share them with students, get responses graded automatically and see which topics need revision. An <strong>MCP server</strong> exposes curriculum search, quiz creation and assessment analytics as typed tools, so Claude and ChatGPT can build a quiz and read back how the class did — within school- and class-level access.</p>
+          <ul class="tags"><li>Python</li><li>MCP</li><li>RAG</li><li>LLM APIs</li></ul>
+        </div>
+
+        <a class="tile cyan wide reveal" href="https://huggingface.co/himanshutitoria/quick-commerce-perishability-model" target="_blank" rel="noopener">
+          <p class="kind">Hugging Face</p>
+          <h3>Quick-Commerce Perishability Tagging</h3>
+          <p class="desc">A fine-tuned <strong>BERT classifier</strong> that tags quick-commerce catalogue products by shelf life, so perishables route differently through storage and delivery. Published as a model and a companion Space on Hugging Face.</p>
+          <ul class="tags"><li>BERT</li><li>Transformers</li><li>Safetensors</li><li>Gradio Space</li><li>MIT</li></ul>
+          <span class="go">Hugging Face <span aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="tile solo reveal" href="https://github.com/himanshuxcode/home_automation_backend" target="_blank" rel="noopener">
+          <p class="kind">Personal build</p>
+          <h3>Home Automation</h3>
+          <p class="desc">A two-part home-automation project: a <strong>FastAPI</strong> service handling JWT auth and user management, and a <strong>Flutter</strong> client with OTP sign-in, per-room device control and a notification feed.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>JWT</li><li>Flutter</li><li>go_router</li></ul>
+          <span class="go">GitHub <span aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="tile ink more reveal" href="https://github.com/himanshuxcode" target="_blank" rel="noopener">
+          <div>
+            <p class="kind">More</p>
+            <h3>Everything else is on GitHub.</h3>
+          </div>
+          <span class="go">github.com/himanshuxcode <span aria-hidden="true">↗</span></span>
         </a>
 
       </div>
@@ -283,18 +303,20 @@
   </section>
 
   <!-- ── CONTACT ──────────────────────────────────────── -->
-  <section id="contact" class="contact">
+  <section id="contact" class="section">
     <div class="wrap">
       <p class="label mono"><span>06</span> Contact</p>
-      <h2 class="reveal">Building something where the<br /><em>model has to actually work?</em></h2>
-      <p class="lede reveal">Open to Applied AI / LLM and backend engineering roles — remote, or on the ground in Bengaluru, Gurugram, Noida, Delhi, Hyderabad, Pune, Mumbai, Chennai or Ahmedabad. Fastest way to reach me is email.</p>
-      <a class="mailto reveal" href="mailto:himanshuxcode@gmail.com">himanshuxcode@gmail.com</a>
-      <ul class="links reveal">
-        <li><a href="https://github.com/himanshuxcode" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/himanshutitoria" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://huggingface.co/himanshutitoria" target="_blank" rel="noopener">Hugging Face</a></li>
-        <li><a href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
-      </ul>
+      <div class="contact reveal">
+        <h2>Building something where the <br /><em>model has to actually work?</em></h2>
+        <p class="lede">Open to Applied AI / LLM and backend engineering roles — remote, or on the ground in Bengaluru, Gurugram, Noida, Delhi, Hyderabad, Pune, Mumbai, Chennai or Ahmedabad. Fastest way to reach me is email.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="mailto:himanshuxcode@gmail.com">himanshuxcode@gmail.com</a>
+          <a class="btn" href="https://github.com/himanshuxcode" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://linkedin.com/in/himanshutitoria" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://huggingface.co/himanshutitoria" target="_blank" rel="noopener">Hugging Face <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
     </div>
   </section>
 
