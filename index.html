@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Himanshu Titoria — Applied AI / LLM Engineer</title>
-<meta name="description" content="Applied AI / LLM engineer building RAG systems, MCP servers and agentic workflows on top of production Python backends. Django, FastAPI, LangGraph, AWS, Cloudflare Workers." />
+<title>Himanshu Titoria — Forward Deployed Engineer · Applied AI &amp; Backend</title>
+<meta name="description" content="Forward Deployed Engineer taking products from a user's problem to production across LLM workflows, agentic systems, MCP and cloud infrastructure. Python, Django, FastAPI, RAG, LangGraph, MCP, AWS, Flutter." />
 <meta name="author" content="Himanshu Titoria" />
 <link rel="canonical" href="https://himanshutitoria.netlify.app/" />
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://himanshutitoria.netlify.app/" />
-<meta property="og:title" content="Himanshu Titoria — Applied AI / LLM Engineer" />
-<meta property="og:description" content="RAG systems, MCP servers and agentic workflows on top of production Python backends." />
+<meta property="og:title" content="Himanshu Titoria — Forward Deployed Engineer · Applied AI &amp; Backend" />
+<meta property="og:description" content="From a user's problem to production: RAG, agentic workflows and MCP integrations on Python backends and AWS." />
 <meta name="twitter:card" content="summary_large_image" />
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23080B18'/><text y='68' x='50' text-anchor='middle' font-size='54' font-family='Georgia,serif' fill='%23246BFD'>H</text></svg>" />
@@ -47,9 +47,10 @@
     <div class="wrap">
       <p class="eyebrow reveal"><span class="dot"></span>Available immediately · notice served</p>
       <h1 class="reveal">Himanshu<br /><em>Titoria</em></h1>
-      <p class="tagline mono reveal">Applied AI / LLM Engineer</p>
+      <p class="tagline mono reveal">Forward Deployed Engineer · Applied AI &amp; Backend</p>
       <p class="lede reveal">
-        Two years shipping production systems where the LLM is a component, not the demo —
+        Two years at early-stage companies taking products from a user's problem to production,
+        where the LLM is a component, not the demo —
         RAG over real content, MCP servers that let Claude and ChatGPT act inside a product,
         agentic workflows. All of it on Python backends I own end to end, from the data model
         to the EC2 box it deploys to.
@@ -71,7 +72,7 @@
   <section class="facts">
     <div class="wrap grid-4">
       <div class="fact reveal"><span class="k mono">Experience</span><span class="v">2 years</span></div>
-      <div class="fact reveal"><span class="k mono">Based in</span><span class="v">Ghaziabad, India</span></div>
+      <div class="fact reveal"><span class="k mono">Based in</span><span class="v">Delhi NCR, India</span></div>
       <div class="fact reveal"><span class="k mono">Open to</span><span class="v">Remote &amp; relocation</span></div>
       <div class="fact reveal"><span class="k mono">Ships</span><span class="v">Backend · Web · Android · iOS</span></div>
     </div>
@@ -87,17 +88,19 @@
           <div>
             <h3><span class="pip blue"></span>Ambition Publishers</h3>
             <p class="pos">Software Engineer — Generative AI &amp; Agentic Systems</p>
-            <p class="ctx">Classroom content and LMS platform</p>
+            <p class="ctx">Classroom content and LMS platform for the Ambition schools network</p>
           </div>
           <p class="when">Nov 2025 — Present</p>
         </header>
         <ul class="points">
-          <li>Built <strong>QuizLoop</strong>, a quiz and learning-analytics platform: teachers create assessments, share them with students, get responses graded automatically, and see which topics need more revision.</li>
-          <li>Developed a <strong>textbook-based RAG pipeline</strong> that generates quiz questions, answer keys and explanations from the relevant textbook content — assessments stay aligned with the prescribed curriculum, and teachers can check the source material.</li>
-          <li>Built an <strong>MCP server</strong> for QuizLoop that exposes curriculum search, quiz creation and assessment analytics as typed tools for Claude and ChatGPT, with backend authorization enforcing school- and class-level access.</li>
+          <li>Owned <strong>QuizLoop</strong> end to end, an AI assessment platform for schools: automated evaluation, <strong>topic-level analytics</strong> that pinpoint each student's gaps (Newton's first law vs. third), and next steps for students and teachers.</li>
+          <li>Designed a <strong>RAG quiz-generation pipeline</strong> — PDF extraction → embeddings → retrieval → structured LLM output — that turns textbooks into quizzes by subject, topic, difficulty and question type, with teacher review before publishing.</li>
+          <li>Built a <strong>LangGraph teacher assistant</strong> that uses tool calling to turn “who is struggling in Physics?” into analytics queries.</li>
+          <li>Shipped a Python <strong>MCP server</strong> that lets teachers use QuizLoop from Claude and ChatGPT, secured with <strong>OAuth 2.0</strong> token validation, scope-based authorization and tenant-aware access to student data.</li>
+          <li>Developed <strong>multi-tenant LMS APIs</strong> — attendance, syllabus, student and teacher management — with per-school RBAC.</li>
         </ul>
         <ul class="tags" aria-label="Tech">
-          <li>Python</li><li>RAG</li><li>MCP</li><li>LLM APIs</li>
+          <li>Python</li><li>RAG</li><li>LangGraph</li><li>MCP</li><li>OAuth 2.0</li><li>LLM APIs</li>
         </ul>
       </article>
 
@@ -113,14 +116,15 @@
         <ul class="points">
           <li>Owned the backend end to end — onboarding, bookings, serviceability, profiles, payments — on <strong>Django/DRF + FastAPI</strong> over PostgreSQL and Redis. Razorpay and WhatsApp Business API messaging ran on Celery workers, deliberately <em>off the request path</em>.</li>
           <li>Chose <strong>shared-schema multi-tenancy</strong> over schema-per-tenant for a 1,000–10,000 tenant target: every artist gets an SEO-indexable subdomain storefront, all on one database.</li>
-          <li>Built the <strong>serviceability engine</strong> — real-time booking eligibility across cities, pincodes, service areas, availability windows and slot duration. Every booking on the platform passes through it.</li>
-          <li>Shipped an <strong>LLM package builder</strong> that turns artist profile, onboarding answers and on-screen selections into an editable 15+ field draft.</li>
+          <li>Built a <strong>location- and time-aware serviceability engine</strong> — real-time booking eligibility across cities, pincodes, service areas, availability windows and slot duration. Every booking on the platform passes through it.</li>
+          <li>Replaced manual entry on a 20+ field package form with an <strong>LLM pre-fill</strong>: profile, onboarding answers and the artist's first selections go to the OpenAI API, which returns an editable 15+ field draft.</li>
           <li>Cut artist onboarding from a <strong>2–4 minute form to near-instant</strong> by pre-filling profiles from Instagram's Graph API.</li>
-          <li>Set up the team's <strong>AI-assisted delivery pipeline</strong>: meeting transcripts → GitHub issues via Claude → coding agents → automated Gemini review → human merge.</li>
-          <li>Ran CI/CD and infra — GitHub Actions (PR → CI → merge → auto-deploy to EC2), EC2/S3/RDS, backups, a cross-account database migration — and shipped the <strong>Android and iOS apps</strong> through Play Console and App Store Connect.</li>
+          <li>Set up the team's <strong>AI-assisted delivery pipeline</strong>: meeting transcripts → GitHub issues via Claude → Claude/Copilot coding agents → automated Gemini review → human merge.</li>
+          <li>Owned CI/CD and infra — GitHub Actions (PR → CI → merge → auto-deploy to EC2), EC2/S3/RDS, backups and a cross-account database migration.</li>
+          <li>Built from scratch and maintained the artists' <strong>Flutter app</strong> — bookings, calendar, services, packages, push notifications, Firebase/Mixpanel analytics — and owned versioning and every <strong>Android and iOS release</strong> on Play Console and App Store Connect.</li>
         </ul>
         <ul class="tags" aria-label="Tech">
-          <li>Django</li><li>DRF</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>AWS</li><li>Flutter</li>
+          <li>Django</li><li>DRF</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>OpenAI API</li><li>AWS</li><li>Flutter</li>
         </ul>
       </article>
 
@@ -155,16 +159,16 @@
         <a class="tile blue wide reveal" href="https://github.com/himanshuxcode/youtube-search-agent" target="_blank" rel="noopener">
           <p class="kind">Open source</p>
           <h3>YouTube Search Agent</h3>
-          <p class="desc">An agent that finds videos YouTube's algorithm would never surface. It decomposes a goal into 5+ sub-queries, fans them out in parallel, scores every candidate on a 5-axis rubric and switches strategy between iterations. One run searched <strong>239 candidates across 4 iterations</strong> and returned five videos with under 515 views each.</p>
+          <p class="desc">An agent that finds videos YouTube's algorithm would never surface. It decomposes a goal into 5+ sub-queries, fans them out in parallel, scores every candidate on a 5-axis rubric, dedupes and ranks for diversity, and switches strategy between iterations. One run searched <strong>239 candidates across 4 iterations</strong> and returned five videos with under 515 views each.</p>
           <ul class="tags"><li>Python</li><li>LangGraph</li><li>LangSmith</li><li>GPT-4o</li><li>Pydantic</li><li>YouTube Data API</li></ul>
           <span class="go">GitHub <span aria-hidden="true">↗</span></span>
         </a>
 
         <div class="tile reveal">
           <p class="kind">At Ambition Publishers</p>
-          <h3>Textbook RAG for teachers</h3>
-          <p class="desc">Retrieval grounded in the publisher's own textbooks, so answers come from the book the class is actually teaching from rather than the model's general knowledge.</p>
-          <ul class="tags"><li>Python</li><li>RAG</li><li>Embeddings</li><li>Evals</li></ul>
+          <h3>Textbook-to-quiz RAG</h3>
+          <p class="desc">PDF extraction → embeddings → retrieval → structured LLM output. Turns the publisher's own textbooks into quizzes by subject, topic, difficulty and question type; a teacher reviews every quiz before it's published.</p>
+          <ul class="tags"><li>Python</li><li>RAG</li><li>Embeddings</li><li>Structured outputs</li></ul>
         </div>
 
         <div class="tile reveal">
@@ -177,8 +181,8 @@
         <div class="tile violet wide reveal">
           <p class="kind">At Ambition Publishers</p>
           <h3>QuizLoop</h3>
-          <p class="desc">A quiz and learning-analytics platform for classrooms: teachers create assessments, share them with students, get responses graded automatically and see which topics need revision. An <strong>MCP server</strong> exposes curriculum search, quiz creation and assessment analytics as typed tools, so Claude and ChatGPT can build a quiz and read back how the class did — within school- and class-level access.</p>
-          <ul class="tags"><li>Python</li><li>MCP</li><li>RAG</li><li>LLM APIs</li></ul>
+          <p class="desc">An AI assessment platform for schools: automated evaluation and topic-level analytics that pinpoint each student's gaps, with next steps for students and teachers. A <strong>LangGraph assistant</strong> turns “who is struggling in Physics?” into analytics queries, and an <strong>OAuth-secured MCP server</strong> lets teachers use QuizLoop from Claude and ChatGPT with tenant-aware access to student data.</p>
+          <ul class="tags"><li>Python</li><li>LangGraph</li><li>MCP</li><li>OAuth 2.0</li><li>RAG</li></ul>
         </div>
 
         <a class="tile cyan wide reveal" href="https://huggingface.co/himanshutitoria/quick-commerce-perishability-model" target="_blank" rel="noopener">
@@ -233,7 +237,7 @@
             <li>FastAPI</li>
             <li>PostgreSQL, MongoDB</li>
             <li>Redis, Celery</li>
-            <li>Multi-tenant architecture</li>
+            <li>Multi-tenancy, OAuth 2.0, RBAC</li>
           </ul>
         </div>
         <div class="stack-col reveal">
@@ -243,7 +247,7 @@
             <li>Cloudflare Workers</li>
             <li>GitHub Actions CI/CD</li>
             <li>Playwright, CodeQL</li>
-            <li>Razorpay, WhatsApp Business API</li>
+            <li>Razorpay, WhatsApp Business API, Instagram Graph API</li>
             <li>Firebase, Mixpanel</li>
           </ul>
         </div>
@@ -267,7 +271,7 @@
       <div class="edu reveal">
         <div>
           <h3>App Development Coordinator — The Binary Club</h3>
-          <p>Ran the app-development track at RKGIT: sessions, project guidance and mentoring for junior members. Volunteer on the same track from Nov 2022.</p>
+          <p>Ran the app-development track at RKGIT: recruited and trained five juniors, gave project guidance, and co-ran a two-day hackathon. Volunteer on the same track from Nov 2022.</p>
         </div>
         <p class="when mono">2022 — 2025</p>
       </div>
@@ -308,7 +312,7 @@
       <p class="label mono"><span>06</span> Contact</p>
       <div class="contact reveal">
         <h2>Building something where the <br /><em>model has to actually work?</em></h2>
-        <p class="lede">Open to Applied AI / LLM and backend engineering roles — remote, or on the ground in Bengaluru, Gurugram, Noida, Delhi, Hyderabad, Pune, Mumbai, Chennai or Ahmedabad. Fastest way to reach me is email.</p>
+        <p class="lede">Open to Forward Deployed, Applied AI and backend engineering roles — remote, or on the ground in Bengaluru, Gurugram, Noida, Delhi, Hyderabad, Pune, Mumbai, Chennai or Ahmedabad. Fastest way to reach me is email.</p>
         <div class="actions">
           <a class="btn btn-light" href="mailto:himanshuxcode@gmail.com">himanshuxcode@gmail.com</a>
           <a class="btn" href="https://github.com/himanshuxcode" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
@@ -325,7 +329,7 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <p class="mono">© <span id="year">2026</span> Himanshu Titoria</p>
-    <p class="mono">Ghaziabad, India</p>
+    <p class="mono">Delhi NCR, India</p>
   </div>
 </footer>
 
