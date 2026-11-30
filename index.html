@@ -6,6 +6,7 @@
 <title>Himanshu Titoria — Forward Deployed Engineer · Applied AI &amp; Backend</title>
 <meta name="description" content="Forward Deployed Engineer taking products from a user's problem to production across LLM workflows, agentic systems, MCP and cloud infrastructure. Python, Django, FastAPI, RAG, LangGraph, MCP, AWS, Flutter." />
 <meta name="author" content="Himanshu Titoria" />
+<meta name="theme-color" content="#05060B" />
 <link rel="canonical" href="https://himanshutitoria.netlify.app/" />
 
 <meta property="og:type" content="website" />
@@ -14,29 +15,30 @@
 <meta property="og:description" content="From a user's problem to production: RAG, agentic workflows and MCP integrations on Python backends and AWS." />
 <meta name="twitter:card" content="summary_large_image" />
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23080B18'/><text y='68' x='50' text-anchor='middle' font-size='54' font-family='Georgia,serif' fill='%23246BFD'>H</text></svg>" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%238B6CFF'/><stop offset='1' stop-color='%2322D3EE'/></linearGradient></defs><rect width='100' height='100' rx='24' fill='%2305060B'/><text y='67' x='50' text-anchor='middle' font-size='50' font-weight='800' font-family='Inter,Arial,sans-serif' fill='url(%23g)'>HT</text></svg>" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
-<script>(function(){var d=document.documentElement;d.classList.add("js");try{var t=localStorage.getItem("theme");if(t)d.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="nav-mark" href="#top"><span>HT</span></a>
-    <nav aria-label="Sections">
-      <a href="#work">Work</a>
+    <a class="brand" href="#top" aria-label="Himanshu Titoria, back to top">
+      <span class="mono-mark" aria-hidden="true">HT</span>
+      <span class="brand-name">Himanshu Titoria</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#work">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#stack">Stack</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button id="theme" class="theme" type="button" aria-label="Switch colour theme">
-      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m11.32 0 1.41 1.41M4.93 4.93l1.41 1.41" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/><circle class="sun" cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6" fill="none"/><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>
-    </button>
+    <a class="btn btn-grad btn-sm" href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener"><span class="pulse" aria-hidden="true"></span>Résumé <span aria-hidden="true">↗</span></a>
   </div>
 </header>
 
@@ -44,54 +46,93 @@
 
   <!-- ── HERO ─────────────────────────────────────────── -->
   <section class="hero" id="top">
-    <div class="wrap">
-      <p class="eyebrow reveal"><span class="dot"></span>Available immediately · notice served</p>
-      <h1 class="reveal">Himanshu<br /><em>Titoria</em></h1>
-      <p class="tagline mono reveal">Forward Deployed Engineer · Applied AI &amp; Backend</p>
+    <div class="hero-bg" aria-hidden="true">
+      <svg class="topo" focusable="false">
+        <filter id="topo-f" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.0044" numOctaves="1" seed="7" result="noise" />
+          <feGaussianBlur in="noise" stdDeviation="3" result="soft" />
+          <feColorMatrix in="soft" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.6 0 0 0 -0.8" result="alpha" />
+          <feComponentTransfer in="alpha" result="bands">
+            <feFuncA type="discrete" tableValues="0 1 0 1 0 1 0 1 0 1 0 1 0 1" />
+          </feComponentTransfer>
+          <feMorphology in="bands" operator="dilate" radius="1" result="fat" />
+          <feComposite in="fat" in2="bands" operator="out" result="lines" />
+          <feGaussianBlur in="lines" stdDeviation="0.5" result="aa" />
+          <feFlood flood-color="#A9B8FF" result="ink" />
+          <feComposite in="ink" in2="aa" operator="in" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#topo-f)" />
+      </svg>
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+      <div class="floor-wrap"><div class="floor"></div></div>
+      <div class="beam"></div>
+    </div>
+
+    <div class="wrap hero-in">
+      <p class="status reveal"><span class="live"></span><span>Available immediately</span><span class="sep">·</span><span class="dim">notice served</span></p>
+      <h1 class="reveal">Himanshu Titoria<br /><span class="grad-text">Forward Deployed Engineer</span></h1>
+      <p class="tagline reveal">Applied AI &amp; Backend · Python · LLMs · RAG · LangGraph · MCP · AWS</p>
       <p class="lede reveal">
         Two years at early-stage companies taking products from a user's problem to production,
-        where the LLM is a component, not the demo —
-        RAG over real content, MCP servers that let Claude and ChatGPT act inside a product,
-        agentic workflows. All of it on Python backends I own end to end, from the data model
-        to the EC2 box it deploys to.
+        where the LLM is a component, not the demo — <span class="hi">RAG over real content</span>, MCP servers that let
+        Claude and ChatGPT act inside a product, agentic workflows. All of it on Python backends I own
+        end to end, from the data model to the EC2 box it deploys to.
       </p>
       <div class="cta reveal">
-        <a class="btn primary" href="mailto:himanshuxcode@gmail.com">Get in touch</a>
-        <a class="btn" href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-grad" href="mailto:himanshuxcode@gmail.com">Get in touch <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
       </div>
-      <ul class="links reveal">
-        <li><a href="https://github.com/himanshuxcode" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/himanshutitoria" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://huggingface.co/himanshutitoria" target="_blank" rel="noopener">Hugging Face</a></li>
+
+      <p class="jump-label reveal">Or jump straight to a build</p>
+      <ul class="jump reveal">
+        <li><a href="#p-youtube"><span class="dot" style="--c: var(--cyan)"></span><b>YouTube Search Agent</b><span class="meta">LangGraph</span><span class="arr" aria-hidden="true">→</span></a></li>
+        <li><a href="#p-quizloop"><span class="dot" style="--c: var(--green)"></span><b>QuizLoop</b><span class="meta">MCP</span><span class="arr" aria-hidden="true">→</span></a></li>
+        <li><a href="#p-perish"><span class="dot" style="--c: var(--violet)"></span><b>Perishability Tagging</b><span class="meta">BERT</span><span class="arr" aria-hidden="true">→</span></a></li>
+        <li><a href="#p-home"><span class="dot" style="--c: var(--pink)"></span><b>Home Automation</b><span class="meta">FastAPI</span><span class="arr" aria-hidden="true">→</span></a></li>
       </ul>
+
+      <dl class="stats reveal">
+        <div><dt>Experience</dt><dd>2 years</dd></div>
+        <div><dt>Based in</dt><dd>Delhi NCR, India</dd></div>
+        <div><dt>Open to</dt><dd>Remote &amp; relocation</dd></div>
+        <div><dt>Ships</dt><dd>Backend · Web · Android · iOS</dd></div>
+      </dl>
     </div>
-    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="strip" aria-label="Core skills">
+      <div class="track">
+        <ul>
+          <li>Python</li><li>Django / DRF</li><li>FastAPI</li><li>RAG</li><li>LangGraph</li><li>LangSmith</li><li>MCP</li><li>OAuth 2.0</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>AWS</li><li>GitHub Actions</li><li>Cloudflare Workers</li><li>Flutter</li><li>Playwright</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Python</li><li>Django / DRF</li><li>FastAPI</li><li>RAG</li><li>LangGraph</li><li>LangSmith</li><li>MCP</li><li>OAuth 2.0</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>AWS</li><li>GitHub Actions</li><li>Cloudflare Workers</li><li>Flutter</li><li>Playwright</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
-  <!-- ── FACTS ────────────────────────────────────────── -->
-  <section class="facts">
-    <div class="wrap grid-4">
-      <div class="fact reveal"><span class="k mono">Experience</span><span class="v">2 years</span></div>
-      <div class="fact reveal"><span class="k mono">Based in</span><span class="v">Delhi NCR, India</span></div>
-      <div class="fact reveal"><span class="k mono">Open to</span><span class="v">Remote &amp; relocation</span></div>
-      <div class="fact reveal"><span class="k mono">Ships</span><span class="v">Backend · Web · Android · iOS</span></div>
-    </div>
-  </section>
+  <div class="paper">
 
-  <!-- ── WORK ─────────────────────────────────────────── -->
+  <!-- ── EXPERIENCE ───────────────────────────────────── -->
   <section id="work" class="section">
     <div class="wrap">
-      <p class="label mono"><span>01</span> Experience</p>
+      <header class="sec-head reveal">
+        <p class="eyebrow" style="--e: var(--teal-ink)">01 · Experience</p>
+        <h2>From a user's problem to production.</h2>
+        <p class="sec-lede">About two years at early-stage companies across LLM workflows, agentic systems, MCP and cloud infrastructure.</p>
+      </header>
 
-      <article class="role reveal">
-        <header class="role-head">
-          <div>
-            <h3><span class="pip blue"></span>Ambition Publishers</h3>
-            <p class="pos">Software Engineer — Generative AI &amp; Agentic Systems</p>
-            <p class="ctx">Classroom content and LMS platform for the Ambition schools network</p>
-          </div>
-          <p class="when">Nov 2025 — Present</p>
-        </header>
+      <article class="card role reveal" style="--acc: var(--cyan); --acc-ink: var(--teal-ink); --acc-tint: rgba(14,116,144,.09)">
+        <div class="role-side">
+          <span class="code">Nov 2025 — Present</span>
+          <h3>Ambition Publishers</h3>
+          <p class="pos">Software Engineer — Generative AI &amp; Agentic Systems</p>
+          <p class="ctx">Classroom content and LMS platform for the Ambition schools network</p>
+          <ul class="tags" aria-label="Tech">
+            <li>Python</li><li>RAG</li><li>LangGraph</li><li>MCP</li><li>OAuth 2.0</li><li>LLM APIs</li>
+          </ul>
+        </div>
         <ul class="points">
           <li>Owned <strong>QuizLoop</strong> end to end, an AI assessment platform for schools: automated evaluation, <strong>topic-level analytics</strong> that pinpoint each student's gaps (Newton's first law vs. third), and next steps for students and teachers.</li>
           <li>Designed a <strong>RAG quiz-generation pipeline</strong> — PDF extraction → embeddings → retrieval → structured LLM output — that turns textbooks into quizzes by subject, topic, difficulty and question type, with teacher review before publishing.</li>
@@ -99,20 +140,18 @@
           <li>Shipped a Python <strong>MCP server</strong> that lets teachers use QuizLoop from Claude and ChatGPT, secured with <strong>OAuth 2.0</strong> token validation, scope-based authorization and tenant-aware access to student data.</li>
           <li>Developed <strong>multi-tenant LMS APIs</strong> — attendance, syllabus, student and teacher management — with per-school RBAC.</li>
         </ul>
-        <ul class="tags" aria-label="Tech">
-          <li>Python</li><li>RAG</li><li>LangGraph</li><li>MCP</li><li>OAuth 2.0</li><li>LLM APIs</li>
-        </ul>
       </article>
 
-      <article class="role reveal">
-        <header class="role-head">
-          <div>
-            <h3><span class="pip violet"></span>BookEve</h3>
-            <p class="pos">SDE <span class="sub">(Feb — Oct 2025)</span> · Intern <span class="sub">(Aug 2024 — Jan 2025)</span></p>
-            <p class="ctx">Multi-tenant platform for independent beauty professionals</p>
-          </div>
-          <p class="when">Aug 2024 — Oct 2025</p>
-        </header>
+      <article class="card role reveal" style="--acc: var(--violet); --acc-ink: var(--violet-ink); --acc-tint: rgba(91,63,224,.09)">
+        <div class="role-side">
+          <span class="code">Aug 2024 — Oct 2025</span>
+          <h3>BookEve</h3>
+          <p class="pos">SDE <span class="sub">(Feb — Oct 2025)</span> · Intern <span class="sub">(Aug 2024 — Jan 2025)</span></p>
+          <p class="ctx">Multi-tenant platform for independent beauty professionals</p>
+          <ul class="tags" aria-label="Tech">
+            <li>Django</li><li>DRF</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>OpenAI API</li><li>AWS</li><li>Flutter</li>
+          </ul>
+        </div>
         <ul class="points">
           <li>Owned the backend end to end — onboarding, bookings, serviceability, profiles, payments — on <strong>Django/DRF + FastAPI</strong> over PostgreSQL and Redis. Razorpay and WhatsApp Business API messaging ran on Celery workers, deliberately <em>off the request path</em>.</li>
           <li>Chose <strong>shared-schema multi-tenancy</strong> over schema-per-tenant for a 1,000–10,000 tenant target: every artist gets an SEO-indexable subdomain storefront, all on one database.</li>
@@ -123,69 +162,76 @@
           <li>Owned CI/CD and infra — GitHub Actions (PR → CI → merge → auto-deploy to EC2), EC2/S3/RDS, backups and a cross-account database migration.</li>
           <li>Built from scratch and maintained the artists' <strong>Flutter app</strong> — bookings, calendar, services, packages, push notifications, Firebase/Mixpanel analytics — and owned versioning and every <strong>Android and iOS release</strong> on Play Console and App Store Connect.</li>
         </ul>
-        <ul class="tags" aria-label="Tech">
-          <li>Django</li><li>DRF</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>OpenAI API</li><li>AWS</li><li>Flutter</li>
-        </ul>
       </article>
 
-      <article class="role reveal">
-        <header class="role-head">
-          <div>
-            <h3><span class="pip cyan"></span>Qmansys Infosolutions</h3>
-            <p class="pos">Software Engineering Intern</p>
-            <p class="ctx">NASSCOM Centre of Excellence — IoT &amp; AI</p>
-          </div>
-          <p class="when">Jul — Oct 2024</p>
-        </header>
+      <article class="card role reveal" style="--acc: var(--green); --acc-ink: var(--green-ink); --acc-tint: rgba(4,120,87,.09)">
+        <div class="role-side">
+          <span class="code">Jul — Oct 2024</span>
+          <h3>Qmansys Infosolutions</h3>
+          <p class="pos">Software Engineering Intern</p>
+          <p class="ctx">NASSCOM Centre of Excellence — IoT &amp; AI</p>
+          <ul class="tags" aria-label="Tech">
+            <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Firebase</li><li>Flutter</li>
+          </ul>
+        </div>
         <ul class="points">
           <li>Three-month internship under the <strong>NASSCOM CoE (IoT &amp; AI)</strong> programme, on the <strong>EV Battery Health Monitoring System</strong>.</li>
           <li>Designed and built the <strong>FastAPI backend</strong> — APIs and data models ingesting real-time battery telemetry: voltage, current and temperature.</li>
           <li>Implemented the <strong>battery-health computation</strong> and wired it to a Flutter client for live monitoring and insights.</li>
-        </ul>
-        <ul class="tags" aria-label="Tech">
-          <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Firebase</li><li>Flutter</li>
         </ul>
       </article>
     </div>
   </section>
 
   <!-- ── PROJECTS ─────────────────────────────────────── -->
-  <section id="projects" class="section alt">
+  <section id="projects" class="section">
     <div class="wrap">
-      <p class="label mono"><span>02</span> Selected builds</p>
+      <header class="sec-head sec-head-row reveal">
+        <div>
+          <p class="eyebrow" style="--e: var(--violet-ink)">02 · Projects</p>
+          <h2>Selected builds</h2>
+        </div>
+        <a class="more-link" href="https://github.com/himanshuxcode" target="_blank" rel="noopener">All on GitHub <span aria-hidden="true">→</span></a>
+      </header>
 
-      <div class="bento">
-
-        <a class="tile blue wide reveal" href="https://github.com/himanshuxcode/youtube-search-agent" target="_blank" rel="noopener">
+      <div class="feature-row">
+        <a class="card proj proj-lead reveal" id="p-youtube" href="https://github.com/himanshuxcode/youtube-search-agent" target="_blank" rel="noopener" style="--acc: var(--cyan); --acc-ink: var(--teal-ink)">
+          <span class="bar"></span>
           <p class="kind">Open source</p>
           <h3>YouTube Search Agent</h3>
-          <p class="desc">An agent that finds videos YouTube's algorithm would never surface. It decomposes a goal into 5+ sub-queries, fans them out in parallel, scores every candidate on a 5-axis rubric, dedupes and ranks for diversity, and switches strategy between iterations. One run searched <strong>239 candidates across 4 iterations</strong> and returned five videos with under 515 views each.</p>
+          <p class="desc">An agent that finds videos YouTube's algorithm would never surface. It decomposes a goal into 5+ sub-queries, fans them out in parallel, scores every candidate on a 5-axis rubric, dedupes and ranks for diversity, and switches strategy between iterations.</p>
           <ul class="tags"><li>Python</li><li>LangGraph</li><li>LangSmith</li><li>GPT-4o</li><li>Pydantic</li><li>YouTube Data API</li></ul>
           <span class="go">GitHub <span aria-hidden="true">↗</span></span>
         </a>
 
-        <div class="tile reveal">
-          <p class="kind">At Ambition Publishers</p>
-          <h3>Textbook-to-quiz RAG</h3>
-          <p class="desc">PDF extraction → embeddings → retrieval → structured LLM output. Turns the publisher's own textbooks into quizzes by subject, topic, difficulty and question type; a teacher reviews every quiz before it's published.</p>
-          <ul class="tags"><li>Python</li><li>RAG</li><li>Embeddings</li><li>Structured outputs</li></ul>
+        <div class="card run reveal">
+          <h3>One run</h3>
+          <p class="run-sub">YouTube Search Agent · traced in LangSmith</p>
+          <p class="big"><span>239</span> candidates searched</p>
+          <div class="iters" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p class="run-foot"><b>4 iterations</b> · returned five videos with under 515 views each</p>
         </div>
+      </div>
 
-        <div class="tile reveal">
-          <p class="kind">NASSCOM CoE internship</p>
-          <h3>EV Battery Health Monitoring</h3>
-          <p class="desc">Real-time telemetry from EV battery packs — voltage, current, temperature — ingested by a <strong>FastAPI</strong> service that computes pack health and streams it to a Flutter app for live monitoring.</p>
-          <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Firebase</li><li>Flutter</li></ul>
-        </div>
-
-        <div class="tile violet wide reveal">
+      <div class="proj-grid">
+        <div class="card proj reveal" id="p-quizloop" style="--acc: var(--green); --acc-ink: var(--green-ink)">
+          <span class="bar"></span>
           <p class="kind">At Ambition Publishers</p>
           <h3>QuizLoop</h3>
           <p class="desc">An AI assessment platform for schools: automated evaluation and topic-level analytics that pinpoint each student's gaps, with next steps for students and teachers. A <strong>LangGraph assistant</strong> turns “who is struggling in Physics?” into analytics queries, and an <strong>OAuth-secured MCP server</strong> lets teachers use QuizLoop from Claude and ChatGPT with tenant-aware access to student data.</p>
           <ul class="tags"><li>Python</li><li>LangGraph</li><li>MCP</li><li>OAuth 2.0</li><li>RAG</li></ul>
         </div>
 
-        <a class="tile cyan wide reveal" href="https://huggingface.co/himanshutitoria/quick-commerce-perishability-model" target="_blank" rel="noopener">
+        <div class="card proj reveal" style="--acc: var(--violet); --acc-ink: var(--violet-ink)">
+          <span class="bar"></span>
+          <p class="kind">At Ambition Publishers</p>
+          <h3>Textbook-to-quiz RAG</h3>
+          <p class="desc">PDF extraction → embeddings → retrieval → structured LLM output. Turns the publisher's own textbooks into quizzes by subject, topic, difficulty and question type; a teacher reviews every quiz before it's published.</p>
+          <ul class="tags"><li>Python</li><li>RAG</li><li>Embeddings</li><li>Structured outputs</li></ul>
+        </div>
+
+        <a class="card proj reveal" id="p-perish" href="https://huggingface.co/himanshutitoria/quick-commerce-perishability-model" target="_blank" rel="noopener" style="--acc: var(--pink); --acc-ink: var(--pink-ink)">
+          <span class="bar"></span>
           <p class="kind">Hugging Face</p>
           <h3>Quick-Commerce Perishability Tagging</h3>
           <p class="desc">A fine-tuned <strong>BERT classifier</strong> that tags quick-commerce catalogue products by shelf life, so perishables route differently through storage and delivery. Published as a model and a companion Space on Hugging Face.</p>
@@ -193,7 +239,16 @@
           <span class="go">Hugging Face <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="tile solo reveal" href="https://github.com/himanshuxcode/home_automation_backend" target="_blank" rel="noopener">
+        <div class="card proj reveal" style="--acc: var(--green); --acc-ink: var(--green-ink)">
+          <span class="bar"></span>
+          <p class="kind">NASSCOM CoE internship</p>
+          <h3>EV Battery Health Monitoring</h3>
+          <p class="desc">Real-time telemetry from EV battery packs — voltage, current, temperature — ingested by a <strong>FastAPI</strong> service that computes pack health and streams it to a Flutter app for live monitoring.</p>
+          <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Firebase</li><li>Flutter</li></ul>
+        </div>
+
+        <a class="card proj reveal" id="p-home" href="https://github.com/himanshuxcode/home_automation_backend" target="_blank" rel="noopener" style="--acc: var(--cyan); --acc-ink: var(--teal-ink)">
+          <span class="bar"></span>
           <p class="kind">Personal build</p>
           <h3>Home Automation</h3>
           <p class="desc">A two-part home-automation project: a <strong>FastAPI</strong> service handling JWT auth and user management, and a <strong>Flutter</strong> client with OTP sign-in, per-room device control and a notification feed.</p>
@@ -201,14 +256,11 @@
           <span class="go">GitHub <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="tile ink more reveal" href="https://github.com/himanshuxcode" target="_blank" rel="noopener">
-          <div>
-            <p class="kind">More</p>
-            <h3>Everything else is on GitHub.</h3>
-          </div>
+        <a class="card proj proj-more reveal" href="https://github.com/himanshuxcode" target="_blank" rel="noopener">
+          <p class="kind">More</p>
+          <h3>Everything else is on GitHub.</h3>
           <span class="go">github.com/himanshuxcode <span aria-hidden="true">↗</span></span>
         </a>
-
       </div>
     </div>
   </section>
@@ -216,10 +268,14 @@
   <!-- ── STACK ────────────────────────────────────────── -->
   <section id="stack" class="section">
     <div class="wrap">
-      <p class="label mono"><span>03</span> Stack</p>
+      <header class="sec-head reveal">
+        <p class="eyebrow" style="--e: var(--green-ink)">03 · Stack</p>
+        <h2>What I build with</h2>
+      </header>
       <div class="stack-grid">
-        <div class="stack-col reveal">
-          <h4>AI &amp; LLM</h4>
+        <div class="card stack reveal" style="--acc: var(--cyan)">
+          <span class="bar"></span>
+          <h3>AI &amp; LLM</h3>
           <ul>
             <li>OpenAI, Anthropic, Gemini APIs</li>
             <li>MCP &amp; tool calling</li>
@@ -229,8 +285,9 @@
             <li>Hugging Face Transformers, Gradio</li>
           </ul>
         </div>
-        <div class="stack-col reveal">
-          <h4>Backend</h4>
+        <div class="card stack reveal" style="--acc: var(--violet)">
+          <span class="bar"></span>
+          <h3>Backend</h3>
           <ul>
             <li>Python</li>
             <li>Django, Django REST Framework</li>
@@ -240,8 +297,9 @@
             <li>Multi-tenancy, OAuth 2.0, RBAC</li>
           </ul>
         </div>
-        <div class="stack-col reveal">
-          <h4>Infra &amp; delivery</h4>
+        <div class="card stack reveal" style="--acc: var(--green)">
+          <span class="bar"></span>
+          <h3>Infra &amp; delivery</h3>
           <ul>
             <li>AWS — EC2, S3, RDS</li>
             <li>Cloudflare Workers</li>
@@ -251,8 +309,9 @@
             <li>Firebase, Mixpanel</li>
           </ul>
         </div>
-        <div class="stack-col reveal">
-          <h4>Also</h4>
+        <div class="card stack reveal" style="--acc: var(--pink)">
+          <span class="bar"></span>
+          <h3>Also</h3>
           <ul>
             <li>TypeScript in production</li>
             <li>Flutter / Dart — both stores</li>
@@ -264,72 +323,105 @@
     </div>
   </section>
 
-  <!-- ── COMMUNITY ────────────────────────────────────── -->
-  <section class="section alt">
-    <div class="wrap">
-      <p class="label mono"><span>04</span> Community</p>
-      <div class="edu reveal">
-        <div>
-          <h3>App Development Coordinator — The Binary Club</h3>
-          <p>Ran the app-development track at RKGIT: recruited and trained five juniors, gave project guidance, and co-ran a two-day hackathon. Volunteer on the same track from Nov 2022.</p>
-        </div>
-        <p class="when mono">2022 — 2025</p>
-      </div>
-      <div class="edu reveal">
-        <div>
-          <h3>Core Member — IOTuino Club</h3>
-          <p>Hardware and IoT projects alongside the CSE (IoT) coursework.</p>
-        </div>
-        <p class="when mono">2023</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── EDUCATION ────────────────────────────────────── -->
+  <!-- ── EDUCATION & COMMUNITY ────────────────────────── -->
   <section class="section">
     <div class="wrap">
-      <p class="label mono"><span>05</span> Education</p>
-      <div class="edu reveal">
-        <div>
-          <h3>B.Tech, Computer Science Engineering (IoT)</h3>
-          <p>Raj Kumar Goel Institute of Technology, Ghaziabad — AKTU Lucknow</p>
+      <header class="sec-head reveal">
+        <p class="eyebrow" style="--e: var(--pink-ink)">04 · Background</p>
+        <h2>Education &amp; community</h2>
+      </header>
+      <div class="edu-grid">
+        <div class="card edu reveal" style="--acc-ink: var(--teal-ink)">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5-10 4.5L2 9.5Z"/><path d="M6 11.5V16c0 1.3 2.7 3 6 3s6-1.7 6-3v-4.5"/><path d="M22 9.5V15"/></svg></span>
+          <div>
+            <h3>B.Tech, Computer Science Engineering (IoT)</h3>
+            <p>Raj Kumar Goel Institute of Technology, Ghaziabad — AKTU Lucknow</p>
+          </div>
+          <span class="when">2025</span>
         </div>
-        <p class="when mono">2025</p>
-      </div>
-      <div class="edu reveal">
-        <div>
-          <h3>GATE 2025 — Computer Science</h3>
-          <p>Qualified</p>
+        <div class="card edu reveal" style="--acc-ink: var(--green-ink)">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg></span>
+          <div>
+            <h3>GATE 2025 — Computer Science</h3>
+            <p>Qualified</p>
+          </div>
+          <span class="when">2025</span>
         </div>
-        <p class="when mono">2025</p>
+        <div class="card edu reveal" style="--acc-ink: var(--violet-ink)">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 13.8c1.8.7 3 2.5 3 5.2"/></svg></span>
+          <div>
+            <h3>App Development Coordinator — The Binary Club</h3>
+            <p>Ran the app-development track at RKGIT: recruited and trained five juniors, gave project guidance, and co-ran a two-day hackathon. Volunteer on the same track from Nov 2022.</p>
+          </div>
+          <span class="when">2022 — 2025</span>
+        </div>
+        <div class="card edu reveal" style="--acc-ink: var(--pink-ink)">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></span>
+          <div>
+            <h3>Core Member — IOTuino Club</h3>
+            <p>Hardware and IoT projects alongside the CSE (IoT) coursework.</p>
+          </div>
+          <span class="when">2023</span>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ── CONTACT ──────────────────────────────────────── -->
-  <section id="contact" class="section">
+  <section id="contact" class="section section-last">
     <div class="wrap">
-      <p class="label mono"><span>06</span> Contact</p>
-      <div class="contact reveal">
-        <h2>Building something where the <br /><em>model has to actually work?</em></h2>
-        <p class="lede">Open to Forward Deployed, Applied AI and backend engineering roles — remote, or on the ground in Bengaluru, Gurugram, Noida, Delhi, Hyderabad, Pune, Mumbai, Chennai or Ahmedabad. Fastest way to reach me is email.</p>
-        <div class="actions">
-          <a class="btn btn-light" href="mailto:himanshuxcode@gmail.com">himanshuxcode@gmail.com</a>
-          <a class="btn" href="https://github.com/himanshuxcode" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-          <a class="btn" href="https://linkedin.com/in/himanshutitoria" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a class="btn" href="https://huggingface.co/himanshutitoria" target="_blank" rel="noopener">Hugging Face <span aria-hidden="true">↗</span></a>
-          <a class="btn" href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
-        </div>
+      <div class="card contact reveal">
+        <p class="eyebrow" style="--e: var(--teal-ink)">05 · Contact</p>
+        <h2>Building something where the <span class="grad-text-ink">model has to actually work?</span></h2>
+        <p class="sec-lede">Open to Forward Deployed, Applied AI and backend engineering roles — remote, or on the ground in Bengaluru, Gurugram, Noida, Delhi, Hyderabad, Pune, Mumbai, Chennai or Ahmedabad. Fastest way to reach me is email.</p>
+        <a class="btn btn-grad btn-lg" href="mailto:himanshuxcode@gmail.com">himanshuxcode@gmail.com <span aria-hidden="true">→</span></a>
+        <ul class="reach">
+          <li><a href="https://github.com/himanshuxcode" target="_blank" rel="noopener"><b>GitHub</b><span>@himanshuxcode</span></a></li>
+          <li><a href="https://linkedin.com/in/himanshutitoria" target="_blank" rel="noopener"><b>LinkedIn</b><span>in/himanshutitoria</span></a></li>
+          <li><a href="https://huggingface.co/himanshutitoria" target="_blank" rel="noopener"><b>Hugging Face</b><span>@himanshutitoria</span></a></li>
+          <li><a href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener"><b>Résumé</b><span>One-page PDF</span></a></li>
+        </ul>
       </div>
     </div>
   </section>
 
+  </div>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <p class="mono">© <span id="year">2026</span> Himanshu Titoria</p>
-    <p class="mono">Delhi NCR, India</p>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top"><span class="mono-mark" aria-hidden="true">HT</span><span class="brand-name">Himanshu Titoria</span></a>
+      <p>Forward Deployed Engineer · Applied AI &amp; Backend</p>
+    </div>
+    <div>
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="#work">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Elsewhere</h4>
+      <ul>
+        <li><a href="https://github.com/himanshuxcode" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/himanshutitoria" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://huggingface.co/himanshutitoria" target="_blank" rel="noopener">Hugging Face</a></li>
+        <li><a href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:himanshuxcode@gmail.com">himanshuxcode@gmail.com</a></li>
+        <li>Delhi NCR, India</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© <span id="year">2026</span> Himanshu Titoria</p>
   </div>
 </footer>
 
