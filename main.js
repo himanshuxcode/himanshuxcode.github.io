@@ -1,13 +1,45 @@
 (function () {
   'use strict';
 
-  // Hairline under the nav once the page scrolls.
+  // Nav firms up once the page scrolls; --p drives the reading-progress line.
   var nav = document.getElementById('nav');
+  var ticking = false;
   var onScroll = function () {
-    nav.classList.toggle('stuck', window.scrollY > 12);
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      var y = window.scrollY;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      nav.classList.toggle('stuck', y > 12);
+      nav.style.setProperty('--p', max > 0 ? Math.min(1, y / max).toFixed(4) : 0);
+      ticking = false;
+    });
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+
+  // Phone menu: the section links fold into a dropdown under the capsule.
+  var menu = document.getElementById('menu');
+  var setOpen = function (open) {
+    nav.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menu.setAttribute('aria-label', open ? 'Close section menu' : 'Open section menu');
+  };
+  menu.addEventListener('click', function () {
+    setOpen(!nav.classList.contains('open'));
+  });
+  document.querySelectorAll('.nav-links a').forEach(function (a) {
+    a.addEventListener('click', function () { setOpen(false); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setOpen(false); menu.focus(); }
+  });
+  document.addEventListener('click', function (e) {
+    if (nav.classList.contains('open') && !nav.contains(e.target)) setOpen(false);
+  });
+  window.matchMedia('(min-width: 861px)').addEventListener('change', function (mq) {
+    if (mq.matches) setOpen(false);
+  });
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hasIO = 'IntersectionObserver' in window;

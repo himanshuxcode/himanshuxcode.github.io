@@ -27,18 +27,27 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
-  <div class="wrap nav-in">
-    <a class="brand" href="#top" aria-label="Himanshu Titoria, back to top">
-      <span class="mono-mark" aria-hidden="true">HT</span>
-      <span class="brand-name">Himanshu Titoria</span>
-    </a>
-    <nav class="nav-links" aria-label="Sections">
-      <a href="#work">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#stack">Stack</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn-grad btn-sm" href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener"><span class="pulse" aria-hidden="true"></span>Résumé <span aria-hidden="true">↗</span></a>
+  <div class="wrap">
+    <div class="nav-in">
+      <a class="brand" href="#top" aria-label="Himanshu Titoria, back to top">
+        <span class="mono-mark" aria-hidden="true">HT</span>
+        <span class="brand-text">
+          <span class="brand-name">Himanshu Titoria</span>
+          <span class="brand-role">Forward Deployed Engineer</span>
+        </span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Sections">
+        <a href="#work">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-grad btn-sm" href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+        <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open section menu"><span></span><span></span></button>
+      </div>
+      <span class="progress" aria-hidden="true"></span>
+    </div>
   </div>
 </header>
 
@@ -389,38 +398,7 @@
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-grid">
-    <div class="foot-brand">
-      <a class="brand" href="#top"><span class="mono-mark" aria-hidden="true">HT</span><span class="brand-name">Himanshu Titoria</span></a>
-      <p>Forward Deployed Engineer · Applied AI &amp; Backend</p>
-    </div>
-    <div>
-      <h4>Sections</h4>
-      <ul>
-        <li><a href="#work">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Elsewhere</h4>
-      <ul>
-        <li><a href="https://github.com/himanshuxcode" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/himanshutitoria" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://huggingface.co/himanshutitoria" target="_blank" rel="noopener">Hugging Face</a></li>
-        <li><a href="assets/Himanshu_Titoria_Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <ul>
-        <li><a href="mailto:himanshuxcode@gmail.com">himanshuxcode@gmail.com</a></li>
-        <li>Delhi NCR, India</li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap foot-base">
+  <div class="wrap foot-in">
     <p>© <span id="year">2026</span> Himanshu Titoria</p>
   </div>
 </footer>
